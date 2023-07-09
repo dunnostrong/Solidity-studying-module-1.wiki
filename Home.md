@@ -86,11 +86,11 @@
 8) Что такое L0 и какие проекты на нем существуют?
 9) Сколько видов роллапов существует? Какие?
 
-1) Трилемма блокчейна относится к общепринятому представлению о том, что с точки зрения децентрализации, безопасности и масштабируемости децентрализованные сети могут обеспечить только два из трех свойств в любой момент времени.
+1. Трилемма блокчейна относится к общепринятому представлению о том, что с точки зрения децентрализации, безопасности и масштабируемости децентрализованные сети могут обеспечить только два из трех свойств в любой момент времени.
 
-2) L2 протоколы
+2. L2 протоколы
 
-3) A Plasma chain is a separate blockchain anchored to Ethereum Mainnet but executing transactions off-chain with its own mechanism for block validation. Plasma chains are sometimes referred to as "child" chains, essentially smaller copies of the Ethereum Mainnet. Plasma chains use [fraud proofs](https://ethereum.org/en/glossary/#fraud-proof) (like [optimistic rollups](https://ethereum.org/en/developers/docs/scaling/optimistic-rollups/)) to arbitrate disputes.
+3. A Plasma chain is a separate blockchain anchored to Ethereum Mainnet but executing transactions off-chain with its own mechanism for block validation. Plasma chains are sometimes referred to as "child" chains, essentially smaller copies of the Ethereum Mainnet. Plasma chains use [fraud proofs](https://ethereum.org/en/glossary/#fraud-proof) (like [optimistic rollups](https://ethereum.org/en/developers/docs/scaling/optimistic-rollups/)) to arbitrate disputes.
 
 Merkle trees enable the creation of an endless stack of these chains that can work to offload bandwidth from parent chains (including Ethereum Mainnet). However, while these chains derive some security from Ethereum (via fraud proofs), their security and efficiency are affected by several design limitations.
 
@@ -98,7 +98,7 @@ Plasma chains primarily store transaction data with the operator and do not publ
 
 The problem starts when the operator, not just any user, is the party acting maliciously. Because the operator is in sole control of the blockchain, they have more incentive to advance invalid state transitions on a larger scale, such as stealing funds belonging to users on the plasma chain.
 
-4) Сайдчейн представляет собой отдельный блокчейн, который связан с основной сетью посредством двустороннего моста. Сайдчейны могут иметь индивидуальные характеристики блоков, собственный механизм консенсуса (в том числе отличный от базового блокчейна) и свой набор валидаторов.
+4. Сайдчейн представляет собой отдельный блокчейн, который связан с основной сетью посредством двустороннего моста. Сайдчейны могут иметь индивидуальные характеристики блоков, собственный механизм консенсуса (в том числе отличный от базового блокчейна) и свой набор валидаторов.
 Базово, сайдчейны работают по традиционной логике моста, работающего на mint/burn-механизме:
  а) На базовом блокчейне в смарт-контракт блокируются токены;
  б) Сайдчейну передается информация о том, что активы были заблокированы;
