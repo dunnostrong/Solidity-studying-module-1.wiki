@@ -85,3 +85,30 @@
 7) Что такое мосты в блокчейне?
 8) Что такое L0 и какие проекты на нем существуют?
 9) Сколько видов роллапов существует? Какие?
+
+1) Трилемма блокчейна относится к общепринятому представлению о том, что с точки зрения децентрализации, безопасности и масштабируемости децентрализованные сети могут обеспечить только два из трех свойств в любой момент времени.
+
+2) L2 протоколы
+
+3) A Plasma chain is a separate blockchain anchored to Ethereum Mainnet but executing transactions off-chain with its own mechanism for block validation. Plasma chains are sometimes referred to as "child" chains, essentially smaller copies of the Ethereum Mainnet. Plasma chains use [fraud proofs](https://ethereum.org/en/glossary/#fraud-proof) (like [optimistic rollups](https://ethereum.org/en/developers/docs/scaling/optimistic-rollups/)) to arbitrate disputes.
+
+Merkle trees enable the creation of an endless stack of these chains that can work to offload bandwidth from parent chains (including Ethereum Mainnet). However, while these chains derive some security from Ethereum (via fraud proofs), their security and efficiency are affected by several design limitations.
+
+Plasma chains primarily store transaction data with the operator and do not publish any data on Mainnet (i.e., besides periodic state commitments). This means users must rely on the operator to provide block data if they need to create fraud proofs challenging invalid transactions. If this system works, then users can always use fraud proofs to secure funds.
+
+The problem starts when the operator, not just any user, is the party acting maliciously. Because the operator is in sole control of the blockchain, they have more incentive to advance invalid state transitions on a larger scale, such as stealing funds belonging to users on the plasma chain.
+
+4) Сайдчейн представляет собой отдельный блокчейн, который связан с основной сетью посредством двустороннего моста. Сайдчейны могут иметь индивидуальные характеристики блоков, собственный механизм консенсуса (в том числе отличный от базового блокчейна) и свой набор валидаторов.
+Базово, сайдчейны работают по традиционной логике моста, работающего на mint/burn-механизме:
+ а) На базовом блокчейне в смарт-контракт блокируются токены;
+ б) Сайдчейну передается информация о том, что активы были заблокированы;
+ в) На сайдчейне минтятся эквивалентное кол-во токенов.
+Аналогично и в обратную сторону: токены сжигаются в сайдчейне, после чего осуществляется разблокировка активов в основной сети.
+
+Несмотря на то, что сайдчейны - очень дешевые, и потенциально могут в себя вместить безлимитное кол-во транзакций и безлимитное кол-во пользователей - у сайдчейнов есть и ряд недостатков:
+Безопасность: У сайдчейнов - свой собственный уровень безопасности, который никак не связан с безопасностью базового блокчейна. При этом, безопасность сайдчейнов базируется исключительно на экономических стимулах и теории игр, а не на строгой криптографии.
+Для создания сайдчейна, по-сути, нужно создавать новую сеть, новый список валидаторов и т.д. Иными словами, нужно с нуля создать сеть и выстроить ее безопасность, что довольно сложно масштабируется.
+
+Пример: Polygon PoS & Gnosis Network. 
+
+
