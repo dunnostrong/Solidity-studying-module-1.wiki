@@ -130,3 +130,13 @@ The problem starts when the operator, not just any user, is the party acting mal
 
 9. 
 Подробная статья с объяснением разницы между optimistic rollups & zk rollups [здесь.](https://academy.binance.com/ru/articles/optimistic-vs-zero-knowledge-rollups-what-s-the-difference)
+
+
+
+Задания**
+
+1. Что такое DeFi 2.0 и какие проекты сейчас существуют?
+
+DeFi 2.0 – это совокупность проектов, направленных на решение проблем DeFi 1.0. DeFi-протоколы направлены на популяризацию финансов, но сталкиваются с такими проблемами, как масштабируемость, безопасность, централизация, ликвидность и доступность информации. DeFi 2.0 направлены на их разрешение и повышение комфорта использования. 
+
+[Статья про DeFi 2.0](https://academy.binance.com/ru/articles/what-is-defi-2-0-and-why-does-it-matter)
